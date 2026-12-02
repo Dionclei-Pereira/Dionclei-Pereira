@@ -39,47 +39,47 @@
 <rect
   x="28.00"
   y="54.00"
-  width="130.10"
+  width="131.26"
   height="9.00"
   fill="#ED8B00"
 />
 
 <rect
-  x="158.10"
+  x="159.26"
   y="54.00"
-  width="80.10"
+  width="81.45"
   height="9.00"
   fill="#3178C6"
 />
 
 <rect
-  x="238.20"
+  x="240.71"
   y="54.00"
-  width="41.47"
+  width="40.09"
   height="9.00"
   fill="#777BB4"
 />
 
 <rect
-  x="279.67"
+  x="280.80"
   y="54.00"
-  width="31.93"
+  width="31.15"
   height="9.00"
   fill="#F7DF1E"
 />
 
 <rect
-  x="311.60"
+  x="311.95"
   y="54.00"
-  width="9.33"
+  width="9.02"
   height="9.00"
   fill="#6440e3"
 />
 
 <rect
-  x="320.93"
+  x="320.97"
   y="54.00"
-  width="1.07"
+  width="1.03"
   height="9.00"
   fill="#e725f5"
 />
@@ -110,7 +110,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  44.25%
+  44.65%
 </text>
 
 
@@ -139,7 +139,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  10.86%
+  10.60%
 </text>
 
 
@@ -168,7 +168,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  27.25%
+  27.70%
 </text>
 
 
@@ -197,7 +197,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  3.17%
+  3.07%
 </text>
 
 
@@ -226,7 +226,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  14.11%
+  13.63%
 </text>
 
 
@@ -255,7 +255,7 @@
   font-size="11.00"
   text-anchor="end"
 >
-  0.36%
+  0.35%
 </text>
 
 </svg>
